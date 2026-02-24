@@ -1,0 +1,69 @@
+.notFoundContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+.notFounfImage {
+  width: 268.99359130859375px;
+  height: 296.9958190917969px;
+  top: 0px;
+  left: 0px;
+  opacity: 1;
+  margin-bottom: 30px;
+}
+.notFoundHeading {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 48px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin: 0px;
+  margin-bottom: 18px;
+}
+.notFoundDescription {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin: 0px;
+  margin-bottom: 18px;
+  color: #989898;
+}
+.HpButton {
+  width: 141px;
+  height: 48px;
+  gap: 8px;
+  border-radius: 12px;
+  padding-top: 12px;
+  padding-right: 32px;
+  padding-bottom: 12px;
+  padding-left: 32px;
+  background: #4094ef;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  color: #ffffff;
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+
+@media (max-width: 578px) {
+  .notFounfImage {
+    width: 156.9962615966797px;
+    height: 172.99755859375px;
+  }
+  .notFoundHeading {
+    font-size: 20px;
+  }
+  .notFoundDescription {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,165 @@
+a {
+  text-decoration: none;
+}
+.postLi {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #dbdbdb;
+  width: 100%;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  border-width: 1px;
+  margin-bottom: 25px;
+}
+.profileSection {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 15px;
+}
+.imgBorder {
+  width: 32px;
+  height: 32px;
+  border: 2px solid transparent;
+  padding: 2px; /* space for gradient border */
+  /* border-image: linear-gradient(
+    314.35deg,
+    #e20337 6.03%,
+    #c60188 40.88%,
+    #7700c3 73.23%
+  );
+  border-image-slice: 1; */
+  background: linear-gradient(
+    314.35deg,
+    #e20337 6.03%,
+    #c60188 40.88%,
+    #7700c3 73.23%
+  );
+  background-clip: padding-box, border-box;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+  border-radius: 43px;
+}
+
+.userProfilePic {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  margin: 10px;
+}
+
+.userName {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  text-decoration: none;
+  color: #262626;
+}
+.postImage {
+  width: 100%;
+  height: 614px;
+  top: 59px;
+}
+
+.postInfoContainer {
+  width: 100%;
+  min-height: 194px;
+  top: 672px;
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  border-width: 1px;
+  border: 1px solid #dbdbdb;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+}
+
+.iconsImage {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.likeButton {
+  cursor: pointer;
+  outline: none;
+  border: none;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.likeIcon,
+.commentIcon,
+.shareIcon {
+  width: 24px;
+  height: 24px;
+  margin-right: 10px;
+}
+.likeIconFill {
+  width: 24px;
+  height: 24px;
+  margin-right: 10px;
+  color: #f05161;
+}
+.likeCounts {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  margin: 0px;
+  margin-bottom: 10px;
+}
+.postCaption {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  margin: 0px;
+  margin-bottom: 10px;
+}
+.createdDate {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #989898;
+  margin: 0px;
+  margin-bottom: 10px;
+}
+.userCommentName {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  margin: 0px;
+  margin-bottom: 10px;
+}
+.userComment {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+@media (max-width: 578px) {
+  .postImage {
+    height: 375px;
+  }
+}
